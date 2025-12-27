@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.py[cod]
+.env
+*.pkl
+*.faiss
+.pytest_cache/
+*.log
+venv/
+env/
+*.ipynb_checkpoints
+.env*
